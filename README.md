@@ -1,4 +1,4 @@
-# Olá, sou o Marcos Vinicius 🧠
+# Olá, sou o Marcos Vinicius
 
 Desenvolvedor com experiência em backend, frontend, mobile, DevOps e análise de dados — do código ao deploy em **dev**, **teste**, **HML** e **produção**, em nuvem ou servidores locais containerizados.
 
@@ -6,7 +6,10 @@ Desenvolvedor com experiência em backend, frontend, mobile, DevOps e análise d
 [![Instagram](https://img.shields.io/badge/mvflo.w-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mvflo.w)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-vinicius-ribeiro-de-carvalho-araujo-092b691b7/)
 
-![Marcos GitHub stats](https://github-readme-stats.vercel.app/api?username=marcosvrca&show_icons=true&theme=dark&count_private=true)
+<p>
+  <img height="180" src="https://github-readme-stats-one-bice.vercel.app/api?username=marcosvrca&show_icons=true&theme=dark&hide_border=true" alt="Marcos GitHub stats" />
+  <img height="180" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=marcosvrca&layout=compact&theme=dark&hide_border=true" alt="Top Langs" />
+</p>
 
 ## Linguagens
 
@@ -55,5 +58,3 @@ Desenvolvedor com experiência em backend, frontend, mobile, DevOps e análise d
 
 ### Ambientes
 `DEV` · `TESTE` · `HML` · `PROD` — nuvem e servidores locais containerizados
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=marcosvrca&layout=compact&theme=dark)
