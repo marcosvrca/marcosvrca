@@ -2,14 +2,27 @@
 
 Desenvolvedor com experiência em backend, frontend, mobile, DevOps e análise de dados — do código ao deploy em **dev**, **teste**, **HML** e **produção**, em nuvem ou servidores locais containerizados.
 
+Graduado em Sistemas para Internet (IFTO), em Palmas-TO. Construo sistemas próprios para problemas reais de empresas.
+
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/marcos.vrca)
 [![Instagram](https://img.shields.io/badge/mvflo.w-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mvflo.w)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-vinicius-ribeiro-de-carvalho-araujo-092b691b7/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-181717?style=for-the-badge&logo=github&logoColor=white)](https://marcosvrca.github.io/portifolio/)
 
 <p>
   <img height="180" src="https://github-readme-stats-one-bice.vercel.app/api?username=marcosvrca&show_icons=true&theme=dark&hide_border=true" alt="Marcos GitHub stats" />
   <img height="180" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=marcosvrca&layout=compact&theme=dark&hide_border=true" alt="Top Langs" />
 </p>
+
+## Projetos em destaque
+
+| Projeto | O que é | Demo / repo |
+|---------|---------|-------------|
+| [Gerenciamento de Obrigações](https://github.com/marcosvrca/player-contabilidade) | Sistema para escritório de contabilidade acompanhar empresas, responsáveis, obrigações e anexos. Visão geral + [API Spring Boot](https://github.com/marcosvrca/gerenciamento-obrigacoes-backend) + [app Flutter](https://github.com/marcosvrca/gerenciamento-obrigacoes-frontend). | [repo raiz](https://github.com/marcosvrca/player-contabilidade) |
+| [Portfólio](https://github.com/marcosvrca/portifolio) | Site pessoal com projetos, stacks e linha do tempo. | [marcosvrca.github.io/portifolio](https://marcosvrca.github.io/portifolio/) |
+| [NDF Futsal](https://github.com/marcosvrca/ndf-futsal) | Matrícula das escolinhas e dashboard (Sheets + Pages/Vercel). | [dashboard](https://ndf-futsal-dashboard.vercel.app) · [formulário](https://marcosvrca.github.io/ndf-futsal/) |
+| [Monteiro Lobato Futsal](https://github.com/marcosvrca/monteiro-lobato-futsal) | Matrícula digital da unidade Monteiro Lobato. | [monteiro-lobato-futsal.vercel.app](https://monteiro-lobato-futsal.vercel.app) |
+| [Sistema de Chamados](https://github.com/marcosvrca/sistema_de_chamados) | Abertura de chamados via WhatsApp (Evolution API) com painel web para agentes. | [repo](https://github.com/marcosvrca/sistema_de_chamados) |
 
 ## Linguagens
 
@@ -17,10 +30,11 @@ Desenvolvedor com experiência em backend, frontend, mobile, DevOps e análise d
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+Também já trabalhei com ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white) e **.Net**.
 
 ## Backend & APIs
 
